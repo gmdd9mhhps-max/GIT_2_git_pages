@@ -17,4 +17,4 @@
 
 
 # СПАСИБО ЗА ВНИМАНИЕ!
-theme:jekyll-theme-minimal
+theme: jekyll-theme-minimal
